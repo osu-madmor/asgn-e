@@ -1,0 +1,170 @@
+<!doctype html>
+<html>
+<head>
+<meta <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>index</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+#wrapper {
+min-width: 375px;
+max-width: 1000px;
+margin-left: auto;
+margin-right: auto;    
+}
+h4{
+		font-size: 120%;
+		color: #292D4E;
+	}
+	@media screen and (min-width:375px){
+header {
+		display: flex;
+        justify-content: flex-start;
+        height: 100px;
+  		margin-left: 10px;
+  		margin-right: 10px; 
+		grid-area:header;
+}
+nav {
+    background-color: lightcyan;
+    margin-bottom: 10px; 
+	grid-area:nav;
+    }
+    
+main {
+    background-color: lightgoldenrodyellow;
+    margin-bottom: 10px; 
+	padding-top: 10px;
+	background-color: #ECDAC8;
+	grid-area:main;
+    } 
+    
+article {
+    background-color: lightpink;
+    margin-bottom: 10px; 
+	grid-area:article;    
+	}
+figcaption{
+	font-size: 130%;
+	color: #292D4E;
+		}
+section {
+	justify-content: center;
+	background-color: #ECDAC8;
+	color: #292D4E;
+	grid-area: section;
+	margin-left: auto;
+	margin-right: auto;
+	height: 200px;
+	width: 700px;
+	padding-top: 5px;
+	padding-right: 30px;
+	padding-bottom: 30px;
+	padding-left: 30px;
+	font-size: 120%;
+	}
+footer {
+	padding-top: 5px;
+	background-color: #292D4E;
+	grid-area: footer;
+	margin-top: 10px;
+	padding-right: 5px;
+	padding-bottom: 5px;
+	padding-left: 5px;
+	font-size: 110%;
+	color: #ECDAC8;
+    }    
+	}
+.topnav {
+	overflow: hidden;
+	background-color: #232D7C;/* back banner*/
+}
+
+.topnav a {
+	float: left;
+	display: block;
+  color:#ECDAC8 ; /* text unclicked */
+	text-align: center;
+	padding: 14px 16px;
+	text-decoration: none;
+	font-size: 17px;
+}
+
+.topnav a:hover {
+	background-color: #5C64A4;
+	color: white; /* text link no hover*/
+}
+
+.topnav a.active {
+	background-color: #7B82B9;/* clicked page*/
+	color: #292D4E;
+}
+
+.topnav .icon {
+  display: none;
+}
+
+@media screen and (max-width: 600px) {
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+}
+#wrapper{
+		display: grid;
+		grid-template-areas: 
+		'header header header header header'
+		'nav nav nav nav nav '
+		'main main main main main'
+		'section section section section section'
+		'footer footer footer footer footer' ;
+	}
+</style>
+</head>
+<body>
+<header><img src="links/header.svg"></header>
+<div class="topnav" id="myTopnav">
+	<a href="index.html" class="active">Home</a>
+	<a href="page2.html">Career</a>
+	<a href="page3.html">Resources</a>
+		<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+	</a></div>
+<div>
+<main> <figure>
+		<img src="links/makesense.jpg" width="100%" />
+		<figcaption> “Does It Make Sense?”<i> April Greiman, 1986</i></figcaption>
+		</figure></main>
+<section>
+<h4><strong>About:</strong></h4> 
+<p>April Greiman is a creative artist in the field of multimedia design. She was one of the first designers to embrace the advancement of computer technology and use it as an intentional design medium. And is still very influential in defining what graphic design is, although she prefers to be labeled as a transmedia artist rather than just a graphic designer. Greiman’s style is vivid and wild. With a wide usage of layers, colors, patterns and texture, she creates dynamic pieces with visual depth and intrigue.</p>
+</section>
+<footer>&copy;Madelyn Morales</footer>
+	
+</div>
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+</body>
+</html>
